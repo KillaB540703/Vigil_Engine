@@ -1,0 +1,26 @@
+{
+"$schema": "https://json-schema.org/draft/2020-12/schema",
+"title": "System Output Contract",
+"type": "object",
+"required": [
+"session_id",
+"system_id",
+"timestamp",
+"status"
+],
+"properties": {
+"session_id": {
+"type": "string"
+},
+"system_id": {
+"type": "string"
+},
+"timestamp": {
+"type": "string"
+},
+"status": {
+"type": "string"
+}
+},
+"additionalProperties": true
+}

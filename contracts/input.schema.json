@@ -1,0 +1,16 @@
+{
+"$schema": "https://json-schema.org/draft/2020-12/schema",
+"title": "System Input Contract",
+"type": "object",
+"required": [
+"session_id",
+"input_data"
+],
+"properties": {
+"session_id": {
+"type": "string"
+},
+"input_data": {}
+},
+"additionalProperties": true
+}
