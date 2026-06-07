@@ -1,0 +1,22 @@
+{
+  "SYSTEM_ID": "Vigil_Engine",
+  "TIER": "3",
+  "STATUS": "FINISHED",
+  "SOVEREIGN": true,
+  "CORE_FUNCTION": "Security layer that monitors for unauthorized changes or intrusions.",
+  "CLI_HOOK": "run --vigil --secure",
+  "DEPENDENCIES": "Sentinel_Engine, Governance_Spine",
+  "INPUT_SCHEMA": "defined_per_run",
+  "OUTPUT_PATH": "./output/",
+  "OUTPUT_FORMAT": "JSONL",
+  "HARNESS": {
+    "ISOLATION": true,
+    "MERGE_ALLOWED": false,
+    "READ_OTHERS_OUTPUT": true,
+    "WRITE_OTHERS_OUTPUT": false,
+    "DRIFT_GUARD": true
+  },
+  "AUTHOR": "KillaB540703",
+  "STUDIO": "Consuming Fire Studio",
+  "GITHUB_REPO": "https://github.com/KillaB540703/Vigil_Engine"
+}
